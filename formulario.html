@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Relevamiento</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Formulario de Registro de Hardware</h1>
+        <nav class="menu-navegacion">
+            <ul>
+                <li><a href="index.html">Volver a la Página Principal</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Carga técnica de componentes</h2>
+            <article>
+                <form action="#" method="POST" class="formulario-relevamiento">
+                  
+                    <div class="campo-form">
+                        <label for="tecnico">Nombre del Técnico:</label>
+                        <input type="text" id="tecnico" name="tecnico" placeholder="Ej. Juan Pérez" required>
+                    </div>
+
+               
+                    <div class="campo-form">
+                        <label for="fecha">Fecha del Relevamiento:</label>
+                        <input type="date" id="fecha" name="fecha" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="categoria">Categoría de Hardware:</label>
+                        <select id="categoria" name="categoria" required>
+                            <option value="">-- Seleccione una opción --</option>
+                            <option value="critico">Hard Crítico (CPU, RAM, Almacenamiento)</option>
+                            <option value="complementario">Hard Complementario (Gráfica, Fuente)</option>
+                            <option value="adicional">Hard Adicional (Periféricos, Redes)</option>
+                        </select>
+                    </div>
+
+                   
+                    <div class="campo-form">
+                        <label for="observaciones">Observaciones / Estado del equipo:</label>
+                        <textarea id="observaciones" name="observaciones" rows="5" placeholder="Escriba aquí si encuentra fallas, suciedad o componentes dañados..."></textarea>
+                    </div>
+
+                   
+                    <div class="campo-form">
+                        <button type="submit" class="btn-enviar">Enviar Relevamiento</button>
+                    </div>
+
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Formulario de Auditoría de Sistemas.</p>
+    </footer>
+
+</body>
+</html>
+

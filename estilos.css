@@ -1,0 +1,130 @@
+/* Estilos Generales */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+section {
+    margin-bottom: 30px;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 20px;
+}
+
+/* Menú de Navegación superior */
+.menu-navegacion ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu-navegacion a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-navegacion a:hover {
+    text-decoration: underline;
+}
+
+/* ALINEACIÓN DE BOTONES EN LA MISMA LÍNEA */
+.contenedor-botones {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+/* Estilos de botones individuales */
+.btn {
+    flex: 1; /* Hace que los botones tengan el mismo tamaño */
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+    text-align: center;
+}
+
+/* Colores solicitados */
+.btn-critico { background-color: #d9534f; } /* Rojo */
+.btn-critico:hover { background-color: #c9302c; }
+
+.btn-complementario { background-color: #f0ad4e; } /* Naranja */
+.btn-complementario:hover { background-color: #ec971f; }
+
+.btn-adicional { background-color: #5cb85c; } /* Verde */
+.btn-adicional:hover { background-color: #449d44; }
+
+/* Estilos del Formulario */
+.formulario-relevamiento {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.campo-form input, .campo-form select, .campo-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.btn-enviar {
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn-enviar:hover {
+    background-color: #1a252f;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: white;
+    margin-top: 40px;
+}
+
